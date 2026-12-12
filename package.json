@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "description": "Wox v2 plugin — copy text from screenshots via OCR (screen region or clipboard image)",
   "license": "MIT",
-  "keywords": ["wox", "wox-plugin", "ocr", "screenshot", "clipboard", "launcher"],
+  "keywords": [
+    "wox",
+    "wox-plugin",
+    "ocr",
+    "screenshot",
+    "clipboard",
+    "launcher"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/jshovan/wox-plugin-ocr"
