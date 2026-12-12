@@ -1,0 +1,15 @@
+{
+  "Id": "6a56d6e2-29a5-4e32-989d-df277e987552",
+  "TriggerKeywords": ["ocr"],
+  "Name": "OCR Text Grab",
+  "Description": "Copy text from screenshots — grab a screen region or OCR the image on your clipboard.",
+  "Author": "Jeremy Shovan",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.0.0",
+  "Runtime": "nodejs",
+  "Website": "",
+  "Entry": "dist/index.js",
+  "Icon": "relative:images/app.svg",
+  "SupportedOS": ["windows", "darwin", "linux"],
+  "SettingDefinitions": []
+}

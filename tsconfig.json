@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "forceConsistentCasingInFileNames": true,
+    "preserveConstEnums": true,
+    "resolveJsonModule": true,
+    "target": "es2020",
+    "module": "esnext",
+    "lib": ["es2020"],
+    "declaration": false,
+    "sourceMap": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": true,
+    "noImplicitReturns": true,
+    "moduleResolution": "bundler",
+    "typeRoots": ["node_modules/@types", "types"],
+    "esModuleInterop": true
+  },
+  "exclude": ["node_modules", "types"]
+}
